@@ -8,18 +8,17 @@
 ## 🏛️ EXECUTIVE TECHNICAL PROFILE
 I am an independent researcher specializing in the intersection of **Advanced Machine Learning Pipelines** and **Somatic Variant Interpretation**. My current structural roadmap is dedicated to developing future-proof technical moats against data automation by deep-diving into multi-exabyte biological systems.
 
-### 🛡️ Verified Global Credentials
 ## 🛡️ Verified Global Credentials
 
 <table>
   <tr>
-    <td><img src="cert-intermediate-ml.png" width="280" alt="Intermediate ML"></td>
-    <td><img src="cert-intro-ml.png" width="280" alt="Intro to ML"></td>
-    <td><img src="cert-pandas.png" width="280" alt="Pandas Engine"></td>
+    <td><img src="Trijal Goel - Intermediate Machine Learning.png" width="280" alt="Intermediate ML"></td>
+    <td><img src="Trijal Goel - Intro to Machine Learning.png" width="280" alt="Intro to ML"></td>
+    <td><img src="Trijal Goel - Pandas.png" width="280" alt="Pandas Engine"></td>
   </tr>
   <tr>
-    <td><img src="cert-python.png" width="280" alt="Core Python"></td>
-    <td><img src="cert-programming.png" width="280" alt="Intro to Programming"></td>
+    <td><img src="Trijal Goel - Python.png" width="280" alt="Core Python"></td>
+    <td><img src="Trijal Goel - Intro to Programming.png" width="280" alt="Intro to Programming"></td>
     <td><p align="center"><strong>5/5 Core Tracks<br>Certified</strong></p></td>
   </tr>
 </table>
