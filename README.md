@@ -12,17 +12,16 @@ I am an independent researcher specializing in the intersection of **Advanced Ma
 
 <table>
   <tr>
+    <td><img src="Trijal Goel - Data Visualization.png" width="280" alt="Data Visualization"></td>
     <td><img src="Trijal Goel - Intermediate Machine Learning.png" width="280" alt="Intermediate ML"></td>
     <td><img src="Trijal Goel - Intro to Machine Learning.png" width="280" alt="Intro to ML"></td>
-    <td><img src="Trijal Goel - Pandas.png" width="280" alt="Pandas Engine"></td>
   </tr>
   <tr>
+    <td><img src="Trijal Goel - Pandas.png" width="280" alt="Pandas Engine"></td>
     <td><img src="Trijal Goel - Python.png" width="280" alt="Core Python"></td>
     <td><img src="Trijal Goel - Intro to Programming.png" width="280" alt="Intro to Programming"></td>
-    <td><p align="center"><strong>5/5 Core Tracks<br>Certified</strong></p></td>
   </tr>
 </table>
-
 
 ---
 
