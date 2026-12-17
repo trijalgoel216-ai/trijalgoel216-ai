@@ -1,42 +1,30 @@
-# ── TRIJAL GOEL ──
-### Computational Genomics Data Scientist & Independent Researcher
-📍 Lucknow, India ──> Emerging Technical Hubs, Europe  
-🧬 **Core Focus:** Machine Learning Architecture for High-Dimensional Biological Arrays  
+Trijal Goel
 
----
+Location: Lucknow, India
+Focus: Genomics, Bioinformatics, Biosecurity Screening, and Deterministic AI Verification
+Status: Gap-year student (Class XII Science — PCB, 91% ISC) preparing for BSc Genomics (Fall 2027)
 
-## 🏛️ EXECUTIVE TECHNICAL PROFILE
-I am an independent researcher specializing in the intersection of **Advanced Machine Learning Pipelines** and **Somatic Variant Interpretation**. My current structural roadmap is dedicated to developing future-proof technical moats against data automation by deep-diving into multi-exabyte biological systems.
+Active Repositories & Code
 
-## 🛡️ Verified Global Credentials
+• sequence-explorer — Python tool that parses NCBI nucleotide sequences (human insulin NM_000207, hemoglobin beta, hemoglobin alpha 1), computes GC content and reverse complements, translates coding regions into amino acid sequences, and splits insulin chains. Verified against Unix command-line pipelines (grep, tr, wc), NCBI reference records, and 89 automated tests.
+• ai-biosecurity-eval-harness — Open-source evaluation and sequence-screening harness combining deterministic rule engines with biological sequence checks and failure-mode analysis.
+• golden-path-portfolio — Deterministic AI document-auditing and multi-agent verification workflows built with Python, JavaScript, n8n, OCR, and LLM APIs.
 
-<table>
-  <tr>
-    <td><img src="Trijal Goel - Data Visualization.png" width="280" alt="Data Visualization"></td>
-    <td><img src="Trijal Goel - Intermediate Machine Learning.png" width="280" alt="Intermediate ML"></td>
-    <td><img src="Trijal Goel - Intro to Machine Learning.png" width="280" alt="Intro to ML"></td>
-  </tr>
-  <tr>
-    <td><img src="Trijal Goel - Pandas.png" width="280" alt="Pandas Engine"></td>
-    <td><img src="Trijal Goel - Python.png" width="280" alt="Core Python"></td>
-    <td><img src="Trijal Goel - Intro to Programming.png" width="280" alt="Intro to Programming"></td>
-  </tr>
-</table>
+Open-Source & Training
 
----
+• nf-core Organization Member — Exploring reproducible Nextflow bioinformatics pipelines.
+• Galaxy Training Network (galaxyproject/training-material) — Merged pull request fixing documentation errors in multi-history tutorials.
+• CSIR-Central Institute of Medicinal and Aromatic Plants (CSIR-CIMAP) — Enrolled in the 7-day offline Plant Transcriptome Data Analysis Program (February 2027, Lucknow).
+• BlueDot Impact — Biosecurity Course Cohort (January – February 2027).
 
-## 🔬 ACTIVE LAB RESEARCH & TARGET SITES
-### 🧪 Project: Evaluating and Addressing Overfitting in Non-Coding Somatic Variant Classification Models
-*   **The Problem:** Predictive machine learning pipelines handling raw clinical sequencing data (TCGA/NCBI data frames) frequently experience data leakage and over-parameterization, memorizing evolutionary noise rather than learning generalizable biological rules.
-*   **The Framework:** Developing robust data visualization frameworks (Seaborn/Matplotlib) and cross-validation matrix shields to audit, measure, and minimize overfitting patterns across the 98% non-coding genomic dark matter.
+Technical Stack
 
----
+• Languages & CLI: Python, JavaScript (Node.js), Bash / Unix (grep, tr, wc), Git / GitHub
+• Bioinformatics: FASTA parsing, NCBI / BLAST lookups, RNA-seq workflows, Galaxy
+• Data & ML: Pandas, NumPy, Scikit-Learn, Matplotlib, Seaborn, pytest
+• Automation & AI: n8n, OCR pipelines, deterministic rule engines, LLM APIs
 
-## 🛠️ THE COMPUTATIONAL STACK
-*   **Languages & Engines:** Python (Advanced Syntax), Bash, Git/GitHub Configuration
-*   **Data Science Libraries:** Pandas Data Frames, NumPy Array Calculations
-*   **Machine Learning Engines:** Scikit-Learn Validation Systems, Ensemble Networks, XGBoost Models
-*   **Data Visualization Engines:** Seaborn Statistical Charts, Matplotlib Graphic Plotting
+Links
 
----
-*Every credential, repository, and pipeline deployed here represents verified hands-on execution.*
+• LinkedIn: linkedin.com/in/trijalgoel
+• Email: trijalgoel216@gmail.com
