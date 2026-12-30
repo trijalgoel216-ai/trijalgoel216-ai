@@ -1,30 +1,25 @@
-Trijal Goel
+# Trijal Goel ? SovereignFlow AI
 
-Location: Lucknow, India
-Focus: Genomics, Bioinformatics, Biosecurity Screening, and Deterministic AI Verification
-Status: Gap-year student (Class XII Science — PCB, 91% ISC) preparing for BSc Genomics (Fall 2027)
+**n8n, Make, API & AI-Agent Reliability Engineering**  
+Lucknow, India (Remote, Worldwide) | [getsovereignflow.com](https://getsovereignflow.com) | `trijalgoel@getsovereignflow.com`
 
-Active Repositories & Code
+I build, fix, and harden n8n, Make, API, webhook, scraping, and AI-agent workflows that stop duplicate leads, silent missed calls, double-posted invoices, and dropped sync records.
 
-• sequence-explorer — Python tool that parses NCBI nucleotide sequences (human insulin NM_000207, hemoglobin beta, hemoglobin alpha 1), computes GC content and reverse complements, translates coding regions into amino acid sequences, and splits insulin chains. Verified against Unix command-line pipelines (grep, tr, wc), NCBI reference records, and 89 automated tests.
-• ai-biosecurity-eval-harness — Open-source evaluation and sequence-screening harness combining deterministic rule engines with biological sequence checks and failure-mode analysis.
-• golden-path-portfolio — Deterministic AI document-auditing and multi-agent verification workflows built with Python, JavaScript, n8n, OCR, and LLM APIs.
+### How I Work
+- **Demand-first delivery:** Send your workflow brief or API docs and I prototype the core or failing path on sample data first.
+- **Zero-trust verification:** Unhappy-path stress testing (duplicate replays, null fields, malformed JSON, 429/500 retries), automated failure alerts, secret-free workflow JSON, 1-page architecture trade-off sheet, runbook, handover recording, and 7-day scoped defect fix window.
+- **Fixed scope:** `$250` Diagnostic Audit (100% credited) | `$450-$950` Single Workflow Fix or Build (3-5 days) | `$400/mo` Care Plan | `$950-$1,800/mo` Growth.
 
-Open-Source & Training
+### Live Work & Proof
+- **[sovereignflow-site](https://github.com/trijalgoel216-ai/sovereignflow-site)** ? Live proof library, stress-test standards, and pricing for [getsovereignflow.com](https://getsovereignflow.com).
+- **Reference Walkthroughs** ? Recorded sample-data builds on [@SovereignFlowAI](https://www.youtube.com/@SovereignFlowAI).
 
-• nf-core Organization Member — Exploring reproducible Nextflow bioinformatics pipelines.
-• Galaxy Training Network (galaxyproject/training-material) — Merged pull request fixing documentation errors in multi-history tutorials.
-• CSIR-Central Institute of Medicinal and Aromatic Plants (CSIR-CIMAP) — Enrolled in the 7-day offline Plant Transcriptome Data Analysis Program (February 2027, Lucknow).
-• BlueDot Impact — Biosecurity Course Cohort (January – February 2027).
+### Technical Stack
+- **Automation & Orchestration:** n8n, Make, Zapier, Webhooks, REST APIs, OAuth2, Cron/Queues
+- **Code & Reliability:** Python, JavaScript (Node.js), Playwright, Docker, Bash, Git/GitHub, pytest
+- **AI-Agent Guardrails:** Strict JSON schema gates, retry backoff, token/cost caps, human fallback routing, eval harnesses
 
-Technical Stack
-
-• Languages & CLI: Python, JavaScript (Node.js), Bash / Unix (grep, tr, wc), Git / GitHub
-• Bioinformatics: FASTA parsing, NCBI / BLAST lookups, RNA-seq workflows, Galaxy
-• Data & ML: Pandas, NumPy, Scikit-Learn, Matplotlib, Seaborn, pytest
-• Automation & AI: n8n, OCR pipelines, deterministic rule engines, LLM APIs
-
-Links
-
-• LinkedIn: linkedin.com/in/trijalgoel
-• Email: trijalgoel216@gmail.com
+### Contact
+- Website & proof library: https://getsovereignflow.com
+- Email: trijalgoel@getsovereignflow.com
+- LinkedIn: https://www.linkedin.com/in/trijalgoel
