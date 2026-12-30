@@ -1,4 +1,4 @@
-# Trijal Goel ? SovereignFlow AI
+# Trijal Goel | SovereignFlow AI
 
 **n8n, Make, API & AI-Agent Reliability Engineering**  
 Lucknow, India (Remote, Worldwide) | [getsovereignflow.com](https://getsovereignflow.com) | `trijalgoel@getsovereignflow.com`
@@ -11,8 +11,8 @@ I build, fix, and harden n8n, Make, API, webhook, scraping, and AI-agent workflo
 - **Fixed scope:** `$250` Diagnostic Audit (100% credited) | `$450-$950` Single Workflow Fix or Build (3-5 days) | `$400/mo` Care Plan | `$950-$1,800/mo` Growth.
 
 ### Live Work & Proof
-- **[sovereignflow-site](https://github.com/trijalgoel216-ai/sovereignflow-site)** ? Live proof library, stress-test standards, and pricing for [getsovereignflow.com](https://getsovereignflow.com).
-- **Reference Walkthroughs** ? Recorded sample-data builds on [@SovereignFlowAI](https://www.youtube.com/@SovereignFlowAI).
+- **[sovereignflow-site](https://github.com/trijalgoel216-ai/sovereignflow-site)** | Live proof library, stress-test standards, and pricing for [getsovereignflow.com](https://getsovereignflow.com).
+- **Reference Walkthroughs** | Recorded sample-data builds on [@SovereignFlowAI](https://www.youtube.com/@SovereignFlowAI).
 
 ### Technical Stack
 - **Automation & Orchestration:** n8n, Make, Zapier, Webhooks, REST APIs, OAuth2, Cron/Queues
